@@ -2,6 +2,9 @@
 import {motion} from "framer-motion"
 import E from "@/public/E.svg"
 import W from "@/public/W.svg"
+import S from "@/public/sinan-logo.png"
+import HU from "@/public/Human vs Machine_ Neon Showdown.png"
+
 import Image from "next/image";
 
 
@@ -14,11 +17,38 @@ const Works = [
     color: 'from-#0CC0B1-600/30 to-blue-700/60',
   },
    {
-    id: 4,
+    id: 2,
     title: 'WasteSwift Dashboard',
     description: 'Implemented dynamic interfaces using React, Material UI, and Next.js for tracking and managing application data',
     icon: W,
     color: 'from-#22C55E-600/30 to-green-600/80',
+  },
+  {
+    id: 3,
+    title: "Edulin Mobile Application",
+    description:
+      "Developed a mobile learning application for an educational platform in Turkey, connecting students with their schools, teachers, and classrooms. The app enables students to access digital books, participate in exams, follow their learning activities, and stay connected with their educational community.",
+    icon: E,
+    color: 'from-#0CC0B1-600/30 to-blue-700/60',
+    category: "Educational Technology",
+  },
+  {
+    id: 4,
+    title: "Sinan Construction Company",
+    description:
+      "Designed and developed a professional corporate website for a construction company, focusing on brand identity, service presentation, and establishing a strong digital presence. The website showcases the company's profile, projects, and construction services.",
+      icon: S,
+      color: 'from-amber-600/30 to-amber-700/60',
+    category: "Corporate Website",
+  },
+  {
+    id: 5,
+    title: "Human vs Machine",
+    description:
+      "Developed an interactive, game-like application that compares human performance with machine capabilities in different tasks. One of its activities challenges users and computers to sort English vocabulary cards, demonstrating differences in speed and performance.",
+      icon: HU,
+     color: 'from-indigo-600/30 to-blue-700/60',
+    category: "Interactive Software",
   },
 ]
 
@@ -43,7 +73,7 @@ export default function Work() {
   };
    
 return (
-    <section className="py-24 px-4 bg-slate-950 relative overflow-hidden">
+    <section id="work" className="py-24 px-4 bg-slate-950 relative overflow-hidden">
         <div className="absolute inset-0">
             <div className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-purple-600/5 rounded-full blur-3xl">
 

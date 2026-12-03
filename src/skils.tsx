@@ -11,7 +11,9 @@ import {
   SiTypescript,
   SiMaterialdesign,
   SiJavascript,
-  SiReact
+  SiReact,
+  SiFlutter,
+  SiDart
 } from "react-icons/si";
 
 const skills = [
@@ -26,6 +28,8 @@ const skills = [
   { icon: SiVuedotjs, name: 'Vue.js', category: 'Frontend' },
   { icon: SiNextdotjs, name: 'Next.js', category: 'Frontend' },
   { icon: SiMaterialdesign, name: 'Material UI', category: 'Frontend' },
+  { icon: SiFlutter, name: 'Flutter', category: 'Mobile' },
+  { icon: SiDart, name: 'Dart', category: 'Mobile' },
 ];;
 
 
@@ -78,7 +82,7 @@ export default function Skills(){
                      initial="hidden"
                      whileInView="visible"
                      viewport={{once:true , margin:"-100px"}}
-                     className="grid fride-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"
+                     className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"
                      >
                           {skills.map((skill, index) => {
                             const Icon = skill.icon

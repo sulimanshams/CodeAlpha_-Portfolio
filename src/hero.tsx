@@ -30,7 +30,6 @@ export default function Hero() {
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center pt-20 px-4 relative overflow-hidden bg-slate-950">
-      {/* Background gradient elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-20 left-10 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute bottom-0 right-10 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
@@ -42,7 +41,6 @@ export default function Hero() {
         animate="visible"
         className="relative z-10 max-w-4xl mx-auto text-center"
       >
-        {/* Main intro */}
         <motion.div variants={itemVariants} className="mb-8">
           <p className="text-purple-400 text-sm font-medium mb-2">Hello I am</p>
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-2">
@@ -51,12 +49,10 @@ export default function Hero() {
           <p className="text-purple-300 text-lg">A Frontend developer who</p>
         </motion.div>
 
-        {/* Hero Card with avatar */}
         <motion.div
           variants={itemVariants}
           className="flex flex-col md:flex-row items-center justify-center gap-8 mb-12"
         >
-          {/* Avatar section */}
           <motion.div
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
@@ -70,7 +66,6 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          {/* Text section */}
           <motion.div variants={itemVariants} className="text-left">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
               Judges a book<br />
@@ -86,7 +81,7 @@ export default function Hero() {
         <motion.div variants={itemVariants}>
           <button className="bg-gradient-to-r from-purple-600 to-purple-700 hover:from-purple-500 hover:to-purple-600 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105"
           onClick={() => {
-              document.getElementById('lab')?.scrollIntoView({ behavior: 'smooth' });
+              document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' });
             }}
           >
             View My Work

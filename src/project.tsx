@@ -7,6 +7,13 @@ import P from "@/public/P.png"
 import B from "@/public/B.png"
 import Q from "@/public/q.png"
 import M from "@/public/Muisic.png"
+import S from "@/public/Sinan.jpg"
+import H from "@/public/HUV.jpg"
+import T from "@/public/Tailor.jpg"
+import EM from "@/public/ED.jpg"
+
+
+
 
 
 
@@ -99,7 +106,72 @@ const projects = [
   ],
   image: M,
   live: "https://music-player2-beta.vercel.app"
-}
+},
+{
+    id: 7,
+    title: "Edulin Mobile App",
+    subtitle: "Educational Learning & School Management Platform",
+    description:
+      "A mobile educational application developed for a school platform in Turkey, connecting students with their schools, teachers, and classrooms. The application provides students with access to digital books, online exams, learning materials, and educational communication in one integrated platform.",
+    features: [
+      "Digital Books & Learning Materials",
+      "Online Exams & Assessments",
+      "Student & Teacher Connectivity",
+      "School & Classroom Communication",
+      "Integrated Learning Experience",
+    ],
+    image: EM,
+  },
+  {
+    id: 8,
+    title: "Sinan Construction Company",
+    subtitle: "Corporate Website & Brand Identity",
+    description:
+      "Designed and developed a professional corporate website for Sinan Construction Company to establish its digital presence and strengthen its brand identity. The website presents the company's profile, construction services, and professional activities through a modern and responsive interface.",
+    features: [
+      "Professional Corporate Website",
+      "Construction Services Presentation",
+      "Brand Identity & Digital Presence",
+      "Modern Responsive UI Design",
+      "Professional Company Profile",
+    ],
+    image: S,
+    live: "https://sinan-company.vercel.app/en"
+
+  },
+  {
+    id: 9,
+    title: "Human vs Machine",
+    subtitle: "Interactive Human & Machine Performance Game",
+    description:
+      "Developed an interactive, game-like application that compares human performance with machine capabilities through different timed challenges. Users compete against automated systems in tasks such as sorting English vocabulary cards, exploring differences in speed and performance between humans and machines.",
+    features: [
+      "Human vs Machine Competition",
+      "Interactive Timed Challenges",
+      "English Vocabulary Card Sorting",
+      "Automated Machine Performance",
+      "Real-Time Performance Comparison",
+    ],
+    image: H,
+    live: "https://h-vs-m.vercel.app"
+
+  },
+  {
+    id: 10,
+    title: "Tailor's Assistant",
+    subtitle: "Tailoring Business Management & ERP System",
+    description:
+      "A comprehensive tailoring management system designed to digitize and streamline tailoring business operations. It covers the complete workflow, from customer registration and body measurements to order tracking, invoice generation, WhatsApp invoice sharing, financial management, debt tracking, and multi-branch administration.",
+    features: [
+      "Customer & Order Management",
+      "Body Measurements Management",
+      "Invoice Generation & WhatsApp Sharing",
+      "Financial Records & Debt Tracking",
+      "Multi-Branch Management",
+    ],
+    image: T,
+    live:"https://tailor-shop-rho.vercel.app"
+  },
 ];
 
 export function Project() {
@@ -206,9 +278,9 @@ export function Project() {
                       ></div>
                     </div>
 
-                    <div className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition">
+                    <div onClick={() => window.open(project.live, "_blank")} className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition">
                       <p className="text-white font-semibold text-lg">
-                        Project Preview
+                        Project View
                       </p>
                     </div>
 
